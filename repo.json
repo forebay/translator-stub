@@ -1,7 +1,7 @@
 {
   "format": 1,
   "importName": "translator-stub",
-  "description": "The smallest working translator, kept as a reference and starting point.",
+  "description": "The smallest working translator, kept as a reference until translators have a plugin model.",
   "topics": [
     "ai",
     "ai-proxy",
@@ -9,7 +9,6 @@
     "forebay",
     "java",
     "llm",
-    "template",
     "translator",
     "typescript",
     "vendor-translator"
