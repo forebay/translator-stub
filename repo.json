@@ -1,6 +1,12 @@
 {
-  "format": 1,
-  "importName": "translator-stub",
+  "format": 3,
+  "name": "translator-stub",
+  "homes": [
+    {
+      "provider": "github",
+      "account": "forebay"
+    }
+  ],
   "description": "The smallest working translator, kept as a reference until translators have a plugin model.",
   "topics": [
     "ai",
@@ -12,5 +18,31 @@
     "translator",
     "typescript",
     "vendor-translator"
+  ],
+  "implements": [
+    {
+      "id": "git:db22cf016187d41a7d0d0849c3f029b4f5151700",
+      "at": [
+        "github:1497760831"
+      ],
+      "standards": [
+        {
+          "name": "versions",
+          "version": 1
+        },
+        {
+          "name": "git",
+          "version": 1
+        },
+        {
+          "name": "naming",
+          "version": 1
+        },
+        {
+          "name": "gitignore",
+          "version": 1
+        }
+      ]
+    }
   ]
 }

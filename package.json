@@ -7,10 +7,6 @@
   "type": "module",
   "license": "MIT",
   "author": "intisy",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/forebay/translator-stub.git"
-  },
   "keywords": [
     "forebay",
     "vendor-translator",
