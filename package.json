@@ -1,18 +1,14 @@
 {
-  "name": "stub-translator",
+  "name": "translator-stub",
   "version": "1.1.0",
-  "description": "The reference vendor translator for the intisy-ai ecosystem: the smallest thing that satisfies the Translator SPI, kept green against every gate.",
+  "description": "The reference vendor translator for the forebay ecosystem: the smallest thing that satisfies the Translator SPI, kept green against every gate.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "type": "module",
   "license": "MIT",
   "author": "intisy",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/intisy-ai/stub-translator.git"
-  },
   "keywords": [
-    "intisy-ai",
+    "forebay",
     "vendor-translator",
     "ir",
     "example",
@@ -28,22 +24,22 @@
     "node": ">=20.0.0"
   },
   "scripts": {
-    "emit:teavm": "node node_modules/@intisy-ai/api/scripts/emit-dts.mjs --java-dir . --module :teavm-stub --out src/generated",
-    "build:teavm": "node node_modules/@intisy-ai/api/scripts/teavm-build.mjs --java-dir . --module :teavm-stub --out src/generated/stub-translator.teavm.js",
+    "emit:teavm": "node node_modules/@intisy/bayonet/scripts/emit-dts.mjs --java-dir . --module :teavm-stub --out src/generated",
+    "build:teavm": "node node_modules/@intisy/bayonet/scripts/teavm-build.mjs --java-dir . --module :teavm-stub --out src/generated/translator-stub.teavm.js",
     "build": "npm run emit:teavm && npm run build:teavm && tsc && node build.mjs",
     "test": "npm run build && vitest run",
     "prepublishOnly": "npm run build",
     "docs": "typedoc"
   },
   "devDependencies": {
-    "@types/node": "^22.0.0",
-    "esbuild": "^0.25.12",
-    "typedoc": "^0.28.20",
-    "typescript": "^5.4.0",
-    "vitest": "^3.2.6"
+    "@types/node": "22.20.1",
+    "esbuild": "0.25.12",
+    "typedoc": "0.28.20",
+    "typescript": "5.9.3",
+    "vitest": "3.2.7"
   },
   "dependencies": {
-    "@intisy-ai/api": "^1.6.0",
-    "@intisy-ai/basekit": "^4.0.0"
+    "@intisy/bayonet": "1.8.0",
+    "@intisy-ai/basekit": "5.0.0"
   }
 }

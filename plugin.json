@@ -1,6 +1,6 @@
 {
-  "$schema": "https://intisy-ai.github.io/api/schema/plugin.schema.json",
-  "id": "stub-translator",
+  "$schema": "./node_modules/@intisy/bayonet/schema/plugin.schema.json",
+  "id": "translator-stub",
   "api": 1,
   "displayName": "Stub translator",
   "publish": {

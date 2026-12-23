@@ -8,13 +8,13 @@ plugins {
 dependencies {
     // teavm transpiles :ir's + :stub's pure types -- no gson/net/nio/etc, matching their own
     // zero-dependency policy.
-    githubImplementation "intisy-ai:basekit:4.0.0:ir"
+    githubImplementation "forebay:basekit:5.0.0:ir"
     implementation project(":stub")
     // SOURCE-retention, so nothing here reaches the bundle. The processor jar is a release asset and
     // carries no transitive metadata, so the annotation types it reads are named beside it.
-    githubCompileOnly "intisy-ai:api:1.7.0:annotations"
-    githubAnnotationProcessor "intisy-ai:api:1.7.0:processor"
-    githubAnnotationProcessor "intisy-ai:api:1.7.0:annotations"
+    githubCompileOnly "weivel:java:1.8.0:annotations"
+    githubAnnotationProcessor "weivel:java:1.8.0:processor"
+    githubAnnotationProcessor "weivel:java:1.8.0:annotations"
     teavm teavm.libs.jsoApis
 }
 
@@ -32,7 +32,7 @@ java {
 
 tasks.named("compileJava") {
     options.release = 17
-    options.compilerArgs << "-Atsemit.name=stub-translator.teavm"
+    options.compilerArgs << "-Atsemit.name=translator-stub.teavm"
 }
 
 teavm.js {
@@ -40,5 +40,5 @@ teavm.js {
     moduleType = JSModuleType.ES2015
     obfuscated = false
     optimization = OptimizationLevel.NONE
-    targetFileName = "stub-translator.js"
+    targetFileName = "translator-stub.js"
 }
