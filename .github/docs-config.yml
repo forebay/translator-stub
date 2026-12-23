@@ -1,0 +1,7 @@
+kind: generic
+description: "Old Java example of a message format translator; it is being replaced."
+sections:
+  - title
+  - description
+  - content
+  - license-badge

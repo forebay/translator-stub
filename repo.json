@@ -7,7 +7,7 @@
       "account": "forebay"
     }
   ],
-  "description": "The smallest working translator, kept as a reference until translators have a plugin model.",
+  "description": "Old Java example of a message format translator; it is being replaced.",
   "topics": [
     "ai",
     "ai-proxy",
